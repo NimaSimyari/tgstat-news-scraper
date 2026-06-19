@@ -1,0 +1,3 @@
+App api_id: 33685623
+App api_hash:467ee34ce3686c443581d6e3e059f094
+

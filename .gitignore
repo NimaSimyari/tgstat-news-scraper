@@ -1,0 +1,32 @@
+# TGStat News Scraper
+
+A Python-based news collection and analysis project using Selenium.
+
+## Features
+
+- Automated data collection
+- Selenium web automation
+- Local SQLite database storage
+- News monitoring and tracking
+
+## Project Structure
+
+- 	gstat_news.db - SQLite database
+- main.py - Python scraper implementation
+
+## Requirements
+
+`ash
+pip install selenium
+python main.py
+
+### 4. ???? .gitignore
+
+`powershell
+@"
+__pycache__/
+*.pyc
+venv/
+.env
+.idea/
+.vscode/
